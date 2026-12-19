@@ -27,7 +27,7 @@ set end of targets to {"Archived/Customer G", "x-coredata://00000000-0000-0000-0
 set end of targets to {"Archived/Customer H", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p130"}
 set end of targets to {"Archived/Customer J", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p127"}
 set end of targets to {"Archived", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p141"}
-set end of targets to {"Employer (Internal)/VMUG", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p14419"}
+set end of targets to {"Employer (Internal)/Community", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p14419"}
 set end of targets to {"Employer (Internal)", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p83"}
 set end of targets to {"Hobby/Sub", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p14481"}
 set end of targets to {"Hobby", "x-coredata://00000000-0000-0000-0000-000000000000/ICFolder/p181"}

@@ -19,7 +19,7 @@ const RULES = [
   ['Travel B', /(\.yy|place-b)/],
   ['Job Search', /(seek\.com|jobs?@|indeed|recruit|talent|careers?|referral|job application|your application|interview|\bhays\b|randstad|jora|glassdoor|workday|linkedin job)/],
   ['Training & Certs', /(examtopics|pearson|\bvue\b|credly|udemy|coursera|pluralsight|learn\.microsoft|chegg|acloudguru|certification|certified|\bexam\b|course|training)/],
-  ['VMUG', /vmug/],
+  ['Community', /(user group|meetup)/],
   ['Employer', /(employer\.example)/],
   ['Home & Strata', /(strata|buildinglink|airtasker|bunnings|real ?estate|\blease\b|\brent\b|landlord|tenancy|neighbourhood watch|nhw|council)/],
   ['Finance & Bills', /(paypal|bank|commbank|netbank|westpac|\banz\b|\bnab\b|latitude|gem ?visa|telstra|optus|vodafone|\btpg\b|origin energy|afterpay|zip ?pay|amex|american express|citibank|\bing\b|ubank|macquarie|\bbill\b|statement|payment due|direct debit|overdue|invoice)/],
