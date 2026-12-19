@@ -1,0 +1,1 @@
+mkdir -p ~/scan && pbpaste > ~/scan/homescan.sh && chmod +x ~/scan/homescan.sh && head -1 ~/scan/homescan.sh

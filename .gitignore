@@ -1,0 +1,5 @@
+*.log
+*.txt
+ids/
+export/
+.DS_Store
