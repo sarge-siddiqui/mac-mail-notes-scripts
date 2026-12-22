@@ -1,0 +1,9 @@
+# Install with:  brew bundle --file=Brewfile
+# Comment out (#) anything you don't want before running.
+
+cask "raycast"          # Spotlight replacement: launcher, clipboard, window snapping, snippets
+cask "alt-tab"          # Windows-style Cmd+Tab with window previews
+cask "jordanbaird-ice"  # hide/organise menu bar icons (free Bartender alternative)
+cask "rectangle"        # keyboard window snapping (skip if you use Raycast's window commands)
+cask "stats"            # CPU/RAM/network/battery in the menu bar
+cask "maccy"            # lightweight clipboard history (skip if using Raycast's)
